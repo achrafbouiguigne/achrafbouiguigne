@@ -25,6 +25,16 @@ Currently working on **TechBuzz**, leading algo sessions at Club CIT, and huntin
 
 ### Stack
 
+<img src="logos/java.svg" width="36" height="36" alt="Java" title="Java"> &nbsp; <img src="logos/python.svg" width="36" height="36" alt="Python" title="Python"> &nbsp; <img src="logos/javascript.svg" width="36" height="36" alt="JavaScript" title="JavaScript">
+
+<img src="logos/spring.svg" width="36" height="36" alt="Spring" title="Spring"> &nbsp; <img src="logos/nodejs.svg" width="36" height="36" alt="Node.js" title="Node.js"> &nbsp; <img src="logos/express.svg" width="36" height="36" alt="Express" title="Express"> &nbsp; <img src="logos/flask.svg" width="36" height="36" alt="Flask" title="Flask"> &nbsp; <img src="logos/graphql.svg" width="36" height="36" alt="GraphQL" title="GraphQL"> &nbsp; <img src="logos/react.svg" width="36" height="36" alt="React" title="React"> &nbsp; <img src="logos/nextjs.svg" width="36" height="36" alt="Next.js" title="Next.js"> &nbsp; <img src="logos/angular.svg" width="36" height="36" alt="Angular" title="Angular"> &nbsp; <img src="logos/laravel.svg" width="36" height="36" alt="Laravel" title="Laravel">
+
+<img src="logos/postgresql.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL"> &nbsp; <img src="logos/mysql.svg" width="36" height="36" alt="MySQL" title="MySQL"> &nbsp; <img src="logos/mongodb.svg" width="36" height="36" alt="MongoDB" title="MongoDB"> &nbsp; <img src="logos/redis.svg" width="36" height="36" alt="Redis" title="Redis"> &nbsp; <img src="logos/apachekafka.svg" width="36" height="36" alt="Apache Kafka" title="Apache Kafka">
+
+<img src="logos/amazonwebservices.svg" width="36" height="36" alt="AWS" title="AWS"> &nbsp; <img src="logos/docker.svg" width="36" height="36" alt="Docker" title="Docker"> &nbsp; <img src="logos/kubernetes.svg" width="36" height="36" alt="Kubernetes" title="Kubernetes"> &nbsp; <img src="logos/jenkins.svg" width="36" height="36" alt="Jenkins" title="Jenkins"> &nbsp; <img src="logos/gitlab.svg" width="36" height="36" alt="GitLab" title="GitLab"> &nbsp; <img src="logos/argocd.svg" width="36" height="36" alt="Argo CD" title="Argo CD"> &nbsp; <img src="logos/terraform.svg" width="36" height="36" alt="Terraform" title="Terraform"> &nbsp; <img src="logos/harbor.svg" width="36" height="36" alt="Harbor" title="Harbor">
+
+<img src="logos/prometheus.svg" width="36" height="36" alt="Prometheus" title="Prometheus"> &nbsp; <img src="logos/grafana.svg" width="36" height="36" alt="Grafana" title="Grafana"> &nbsp; <img src="logos/vault.svg" width="36" height="36" alt="Vault" title="Vault"> &nbsp; <img src="logos/sonarqube.svg" width="36" height="36" alt="SonarQube" title="SonarQube"> &nbsp; <img src="logos/junit.svg" width="36" height="36" alt="JUnit" title="JUnit">
+
 **Backend:** Java · Spring Boot 3 · Python · Flask · Express.js · Node.js  
 **Frontend:** React · Next.js · JavaScript · TypeScript · Thymeleaf · Bootstrap  
 **DevOps:** Docker · Kubernetes · GitLab CI/CD · ArgoCD · Terraform · Ansible · Prometheus · Grafana · Vault  
